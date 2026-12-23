@@ -18,7 +18,7 @@ My primary goal is to develop model-based, offline, or online learning algorithm
 
 * **Equilibrium Finding Theory** and Last-Iterate Convergence.
     * **Constrained Exploitability Descent (CED)** for two-player zero-sum games.
-    * **Divergence-Regularized Discounted Aggregation (DRDA)** for multiplayer imperfect information games.
+    * **Divergence-Regularized Discounted Aggregation (DRDA)** for multiplayer imperfect-information games.
 * **Multi-Level Strategic Generalization** in Networked Pursuit-Evasion Games.
     * **Equilibrium Policy Generalization (EPG)** for adversarial robustness.
     * **Worst-Case Robust Real-Time Strategies (R2PS)** under partial observability.
