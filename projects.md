@@ -4,17 +4,17 @@ title: Research Projects
 permalink: /projects/
 ---
 
-### 1. Equilibrium Crucible
+### 1. Equilibrium Crucible (current)
 * **Role:** Project Initiator (Nov. 2026 – present)
 * **Description:** Coding agents can build simulators from the written rules of existing real-world games, and sophisticated multi-agent reinforcement learning can precompute strategies close to equilibrium. Players and designers can refer to those strategies. The environments with these equilibrium opponents embedded form the Equilibrium Crucible. The ultimate purpose is to provide potential training environments for any artificial super learners trained from scratch, with multi-agent complexity, while fitting traditional RL paradigms.
 * [Project cover page](/assets/cover_page.pdf)
 
-### 2. Equilibrium Finding in Multi-Agent Systems
+### 2. Equilibrium Finding in Multi-Agent Systems (previous)
 * **Description:** Core research focusing on theoretically rigorous and practically applicable algorithms for finding Nash equilibria in complex stochastic games. This work led to the development of methods like **Constrained Exploitability Descent (CED)** and **Divergence-Regularized Discounted Aggregation (DRDA)**.
 * **Key Outcomes:** Converging algorithms designed specifically for integration with Deep RL and large-scale function approximation.
 * **Related Publications:** ICML 2025 (CED), ICLR 2025 (DRDA), IEEE TNNLS 2025.
 
-### 3. Multi-Level Strategic Generalization in Networked Pursuit-Evasion Games
+### 3. Multi-Level Strategic Generalization in Networked Pursuit-Evasion Games (previous)
 * **Description:** A security team on a street graph chooses where a few sensors should stand, then moves pursuers after a detection. One graph representation is trained separately for the two decisions, with separate parameters and a separate update at each level. Cooperative pursuit, an adversarial game and imperfect information are reduced by sequential decisions, a fixed equilibrium opponent and a belief.
 * **Key Outcomes:** Equilibrium Policy Generalization (EPG) achieved cross-graph zero-shot generalization. R2PS extends EPG via belief maintenance for perfect-information adversarial decisions. Both policies of the multi-level work transfer to held-out metropolitan maps with no per-map retraining.
 * **Related Publications:** NeurIPS 2025 (EPG); ICLR 2026 (R2PS); manuscript (working paper, to be released soon).
