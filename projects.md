@@ -12,11 +12,11 @@ permalink: /projects/
 ### 2. Equilibrium Finding in Multi-Agent Systems
 * **Description:** Core research focusing on theoretically rigorous and practically applicable algorithms for finding Nash equilibria in complex stochastic games. This work led to the development of methods like **Constrained Exploitability Descent (CED)** and **Divergence-Regularized Discounted Aggregation (DRDA)**.
 * **Key Outcomes:** Converging algorithms designed specifically for integration with Deep RL and large-scale function approximation.
-* **Related Publications:** ICML 2025, ICLR 2025, IEEE TNNLS 2025.
+* **Related Publications:** ICML 2025 (CED), ICLR 2025 (DRDA), IEEE TNNLS 2025.
 
 ### 3. Multi-Level Strategic Generalization in Networked Pursuit-Evasion Games
-* **Description:** Builds on **Equilibrium Policy Generalization (EPG)**, an RL paradigm for real-time robust strategies in adversarial games under dynamically changing environments, such as pursuit-evasion on varying graph structures. A security team on a street graph chooses where a few sensors should stand, then moves pursuers after a detection. One graph representation is trained separately for the two decisions, with separate parameters and a separate update at each level. Cooperative pursuit, an adversarial game and imperfect information are reduced by sequential decisions, a fixed equilibrium opponent and a belief.
-* **Key Outcomes:** EPG achieved cross-graph zero-shot generalization. Both policies of the multi-level work transfer to held-out metropolitan maps with no per-map retraining. **R2PS** (ICLR 2026) extends EPG via belief maintenance for perfect- and imperfect-information adversarial decisions.
+* **Description:** A security team on a street graph chooses where a few sensors should stand, then moves pursuers after a detection. One graph representation is trained separately for the two decisions, with separate parameters and a separate update at each level. Cooperative pursuit, an adversarial game and imperfect information are reduced by sequential decisions, a fixed equilibrium opponent and a belief.
+* **Key Outcomes:** Equilibrium Policy Generalization (EPG) achieved cross-graph zero-shot generalization. Both policies of the multi-level work transfer to held-out metropolitan maps with no per-map retraining. R2PS extends EPG via belief maintenance for perfect-information adversarial decisions.
 * **Related Publications:** NeurIPS 2025 (EPG); ICLR 2026 (R2PS); manuscript (working paper, to be released soon).
 
 <hr>
