@@ -17,10 +17,10 @@ My research develops equilibrium finding theory with last-iterate convergence gu
 My primary goal is to develop model-based, offline, or online learning algorithms with **last-iterate convergence guarantees** towards approximate or exact equilibria or optimal solutions, facilitating stable implementation in deep RL contexts. Key research themes include:
 
 * **Equilibrium Finding Theory** and Last-Iterate Convergence.
-* **Multi-Agent Reinforcement Learning (MARL)** in Dynamic Games.
-* **Equilibrium Policy Generalization (EPG)** for Adversarial Robustness.
-* **Worst-Case Robust Real-Time Strategies (R2PS)** under Partial Observability.
+    * **Multi-Agent Reinforcement Learning (MARL)** in Dynamic Games.
 * **Multi-Level Strategic Generalization** in Networked Pursuit-Evasion Games.
+    * **Equilibrium Policy Generalization (EPG)** for Adversarial Robustness.
+    * **Worst-Case Robust Real-Time Strategies (R2PS)** under Partial Observability.
 * **Equilibrium Crucible** project, whose ultimate purpose is to provide potential training environments for any artificial super learners trained from scratch, with multi-agent complexity while fitting traditional RL paradigms.
 
 ### Education
