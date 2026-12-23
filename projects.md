@@ -7,7 +7,7 @@ permalink: /projects/
 ### 1. Equilibrium Crucible
 * **Role:** Project Initiator (Nov. 2026 – present)
 * **Description:** Coding agents can build simulators from the written rules of existing real-world games, and sophisticated multi-agent reinforcement learning can precompute strategies close to equilibrium. Players and designers can refer to those strategies. The environments with these equilibrium opponents embedded form the Equilibrium Crucible. The ultimate purpose is to provide potential training environments for any artificial super learners trained from scratch, with multi-agent complexity, while fitting traditional RL paradigms.
-* **Key Outcomes:** A multiplayer game can keep simple rules, and adding players is enough for the optimal solution to demand a very high level of strategy, while the embedded opponents keep the learning problem more stationary. In Equilibrium Crucible, widely validated single-agent reinforcement learning algorithms can train any artificial super learners from scratch and acquire generalizable intelligence for the learning agent, without over-exploiting preferential opponent strategies.
+* **Key Outcomes:** [Project cover page](/assets/cover_page.pdf)
 
 ### 2. Equilibrium Finding in Multi-Agent Systems
 * **Description:** Core research focusing on theoretically rigorous and practically applicable algorithms for finding Nash equilibria in complex stochastic games. This work led to the development of methods like **Constrained Exploitability Descent (CED)** and **Divergence-Regularized Discounted Aggregation (DRDA)**.
