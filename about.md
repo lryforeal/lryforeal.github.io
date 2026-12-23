@@ -20,8 +20,8 @@ My primary goal is to develop model-based, offline, or online learning algorithm
     * **Constrained Exploitability Descent (CED)** for two-player zero-sum games.
     * **Divergence-Regularized Discounted Aggregation (DRDA)** for multiplayer imperfect information games.
 * **Multi-Level Strategic Generalization** in Networked Pursuit-Evasion Games.
-    * **Equilibrium Policy Generalization (EPG)** for Adversarial Robustness.
-    * **Worst-Case Robust Real-Time Strategies (R2PS)** under Partial Observability.
+    * **Equilibrium Policy Generalization (EPG)** for adversarial robustness.
+    * **Worst-Case Robust Real-Time Strategies (R2PS)** under partial observability.
 * **Equilibrium Crucible** Project.
     * Coding agents can build simulators from written rules of existing games, and sophisticated multi-agent reinforcement learning can precompute near-equilibrium strategies. Players and designers can refer to those strategies. Environments with these equilibrium opponents form the Equilibrium Crucible. The ultimate purpose is artificial super intelligence. These potential training environments let any artificial super learners benefit from multi-agent complexity while fitting traditional RL paradigms.
     * A multiplayer game can keep simple rules, and adding players is enough for the optimal solution to demand a very high level of strategy, while the embedded opponents keep the learning problem more stationary. In Equilibrium Crucible, widely validated single-agent reinforcement learning algorithms can acquire generalizable intelligence for the learning agent, without over-exploiting preferential opponent strategies.
