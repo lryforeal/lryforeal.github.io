@@ -7,9 +7,9 @@ permalink: /
     <img src="/assets/img/photo.jpg" alt="Runyu Lu Photo" width="180"/> 
 </div>
 
-Hello! I'm **Runyu Lu (陆润宇)**, a recent Ph.D. in Computer Applied Technology (Jul. 2026) from the University of Chinese Academy of Sciences (UCAS), supervised by **Prof. Dongbin Zhao**. I specialize in **Game Theory** and **Multi-Agent Reinforcement Learning**, and I am initiating **Equilibrium Crucible** to provide potential training environments with multi-agent complexity, while fitting traditional RL paradigms.
+Hello! I'm **Runyu Lu (陆润宇)**, a recent Ph.D. in Computer Applied Technology (Jul. 2026) from the University of Chinese Academy of Sciences (UCAS), supervised by **Prof. Dongbin Zhao**. I specialize in **Game Theory** and **Multi-Agent Reinforcement Learning**, and I am initiating **Equilibrium Crucible**, whose ultimate purpose is to provide potential training environments for any artificial super learners trained from scratch, with multi-agent complexity while fitting traditional RL paradigms.
 
-My research focuses on **equilibrium learning**, aiming to develop model-based, offline, or online Multi-Agent Reinforcement Learning (MARL) algorithms with **last-iterate convergence guarantees** in dynamic games or multi-agent systems. I proposed **Equilibrium Policy Generalization (EPG)**, **R2PS** for partial observability via belief maintenance, and a working paper on **multi-level strategic generalization**, in which one graph representation unifies sensor placement with cooperative pursuit in an adversarial game under imperfect information.
+My research focuses on **equilibrium learning**, aiming to develop model-based, offline, or online Multi-Agent Reinforcement Learning (MARL) algorithms with **last-iterate convergence guarantees** in dynamic games or multi-agent systems. I proposed **Equilibrium Policy Generalization (EPG)**, **R2PS** for partial observability via belief maintenance, and a working paper on **multi-level strategic generalization**, in which one graph representation, trained separately for sensor placement and pursuit, lets both decisions transfer to an unseen street graph in one forward pass.
 
 Prior to my Ph.D., I earned my B.Eng. in Computer Science and Technology from the University of Chinese Academy of Sciences.
 
@@ -17,7 +17,7 @@ Prior to my Ph.D., I earned my B.Eng. in Computer Science and Technology from th
 
 ## 📰 News
 
-* **[Nov 2026]** I am initiating **Equilibrium Crucible**, providing potential training environments with multi-agent complexity, while fitting traditional RL paradigms.
+* **[Nov 2026]** I am initiating **Equilibrium Crucible**, whose ultimate purpose is to provide potential training environments for any artificial super learners trained from scratch, with multi-agent complexity, while fitting traditional RL paradigms.
 
 * **[Jul 2026]** I graduated from UCAS and was honored as **Outstanding Graduate**.
 
@@ -82,4 +82,4 @@ Prior to my Ph.D., I earned my B.Eng. in Computer Science and Technology from th
 * **[Working Paper] Multi-Level Strategic Generalization in Networked Pursuit-Evasion Games.**
     * **Lu, R.**, Shi, R., Zhu Y., Zhao D. (manuscript to be released soon)
 
-    **Summary:** One graph representation unifies a single agent placing sensors with cooperative pursuers in an adversarial game under imperfect information. Parameters and updates stay separate, and the policies transfer across unseen street graphs. Capture within one hop and observation within two hops stay fixed.
+    **Summary:** A security team on a street graph has two decisions: where a few sensors should stand, and how pursuers should move after a detection, often while the evader is out of sight. The street network changes the dynamics with the map, so a policy for one city is not yet a policy for the next. One graph representation, trained separately for the two decisions, lets both transfer to an unseen graph in one forward pass. Cooperative pursuit, an adversarial game and imperfect information are reduced in that order by sequential decisions, a fixed equilibrium opponent and a belief, and the same sequential decisions choose the sensor layout.

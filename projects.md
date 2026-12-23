@@ -8,8 +8,8 @@ permalink: /projects/
 
 ### 1. Equilibrium Crucible
 * **Role:** Project Initiator (Nov. 2026 – present)
-* **Description:** Coding agents can build simulators from the written rules of existing real-world games, and sophisticated multi-agent reinforcement learning can precompute strategies close to equilibrium. Players and designers can refer to those strategies. The environments with these equilibrium opponents embedded form the Equilibrium Crucible, potential training environments with multi-agent complexity, while fitting traditional RL paradigms.
-* **Key Outcomes:** A multiplayer game can keep simple rules, and adding players is enough for the optimal solution to demand a very high level of strategy, while the embedded opponents keep the learning problem more stationary. In Equilibrium Crucible, widely validated single-agent reinforcement learning algorithms can acquire generalizable intelligence for the learning agent, without over-exploiting preferential opponent strategies.
+* **Description:** Coding agents can build simulators from the written rules of existing real-world games, and sophisticated multi-agent reinforcement learning can precompute strategies close to equilibrium. Players and designers can refer to those strategies. The environments with these equilibrium opponents embedded form the Equilibrium Crucible. The ultimate purpose is to provide potential training environments for any artificial super learners trained from scratch, with multi-agent complexity, while fitting traditional RL paradigms.
+* **Key Outcomes:** A multiplayer game can keep simple rules, and adding players is enough for the optimal solution to demand a very high level of strategy, while the embedded opponents keep the learning problem more stationary. In Equilibrium Crucible, widely validated single-agent reinforcement learning algorithms can train any artificial super learners from scratch and acquire generalizable intelligence for the learning agent, without over-exploiting preferential opponent strategies.
 
 ### 2. Equilibrium Finding in Multi-Agent Systems
 * **Description:** Core research focusing on theoretically rigorous and practically applicable algorithms for finding Nash equilibria in complex stochastic games. This work led to the development of methods like **Constrained Exploitability Descent (CED)** and **Divergence-Regularized Discounted Aggregation (DRDA)**.
@@ -22,8 +22,8 @@ permalink: /projects/
 * **Related Publications:** NeurIPS 2025.
 
 ### 4. Multi-Level Strategic Generalization in Networked Pursuit-Evasion Games
-* **Description:** Builds on EPG and R2PS. One graph representation unifies a single agent placing sensors with a low-level policy in which pursuers cooperate in an adversarial game under imperfect information. Parameters and updates stay separate.
-* **Key Outcomes:** The policies transfer across unseen street graphs. Capture within one hop and observation within two hops stay fixed. **R2PS** (ICLR 2026) extends EPG via belief maintenance for perfect- and imperfect-information adversarial decisions.
+* **Description:** A security team on a street graph chooses where a few sensors should stand, then moves pursuers after a detection. One graph representation is trained separately for the two decisions, with separate parameters and a separate update at each level. Cooperative pursuit, an adversarial game and imperfect information are reduced by sequential decisions, a fixed equilibrium opponent and a belief.
+* **Key Outcomes:** Both policies transfer to held-out metropolitan maps with no per-map retraining. **R2PS** (ICLR 2026) extends EPG via belief maintenance for perfect- and imperfect-information adversarial decisions.
 * **Related Publications:** ICLR 2026 (R2PS); manuscript (working paper, to be released soon).
 
 <hr>
