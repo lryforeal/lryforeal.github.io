@@ -16,7 +16,7 @@ permalink: /projects/
 
 ### 3. Multi-Level Strategic Generalization in Networked Pursuit-Evasion Games
 * **Description:** A security team on a street graph chooses where a few sensors should stand, then moves pursuers after a detection. One graph representation is trained separately for the two decisions, with separate parameters and a separate update at each level. Cooperative pursuit, an adversarial game and imperfect information are reduced by sequential decisions, a fixed equilibrium opponent and a belief.
-* **Key Outcomes:** Equilibrium Policy Generalization (EPG) achieved cross-graph zero-shot generalization. Both policies of the multi-level work transfer to held-out metropolitan maps with no per-map retraining. R2PS extends EPG via belief maintenance for perfect-information adversarial decisions.
+* **Key Outcomes:** Equilibrium Policy Generalization (EPG) achieved cross-graph zero-shot generalization. R2PS extends EPG via belief maintenance for perfect-information adversarial decisions. Both policies of the multi-level work transfer to held-out metropolitan maps with no per-map retraining.
 * **Related Publications:** NeurIPS 2025 (EPG); ICLR 2026 (R2PS); manuscript (working paper, to be released soon).
 
 <hr>
