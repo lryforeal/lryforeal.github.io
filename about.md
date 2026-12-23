@@ -43,5 +43,5 @@ My primary goal is to develop model-based, offline, or online learning algorithm
 
 | Category | Expertise |
 | :--- | :--- |
-| **Programming** | Building hierarchical coding-agent framework for automated RL theoretical research |
+| **Programming** | Building hierarchical coding-agent framework for automated RL research |
 | **Core Expertise** | Reinforcement Learning, Game Theory, Algorithm Design, Multi-Agent Systems |
