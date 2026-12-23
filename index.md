@@ -15,7 +15,7 @@ My research develops equilibrium finding theory with last-iterate convergence gu
 
 ## 📰 News
 
-* **[Nov 2026]** I am currently initiating **Equilibrium Crucible** project, whose ultimate purpose is to provide potential training environments for any artificial super learners trained from scratch, with multi-agent complexity, while fitting traditional RL paradigms.
+* **[Nov 2026]** I initiated the **Equilibrium Crucible** project, aiming to provide complex multi-agent training environments embedded with equilibrium opponents for super learners.
 
 * **[Jul 2026]** I graduated from UCAS and was honored as **Outstanding Graduate**.
 
