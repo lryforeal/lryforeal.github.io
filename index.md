@@ -9,7 +9,7 @@ permalink: /
 
 Hello! I'm **Runyu Lu (陆润宇)**, from the University of Chinese Academy of Sciences (UCAS), supervised by **Prof. Dongbin Zhao**. I completed my Ph.D. in July 2026, specializing in **Game Theory** and **Multi-Agent Reinforcement Learning**. I am currently initiating **Equilibrium Crucible** project, whose ultimate purpose is to provide potential training environments for any artificial super learners trained from scratch, with multi-agent complexity while fitting traditional RL paradigms.
 
-My research develops equilibrium finding theory with last-iterate convergence guarantees, and policy generalization including **Equilibrium Policy Generalization (EPG)**, **R2PS**, and a multi-level strategic generalization method. Before the Ph.D., I earned a B.Eng. in Computer Science and Technology from UCAS.
+My research develops equilibrium finding theory with last-iterate convergence guarantees, and policy generalization including **Equilibrium Policy Generalization (EPG)**, **Worst-Case Robust Real-Time Strategies (R2PS)**, and a multi-level strategic generalization method. Before the Ph.D., I earned a B.Eng. in Computer Science and Technology from UCAS.
 
 ---
 
