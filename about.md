@@ -6,9 +6,9 @@ permalink: /about/
 
 ## Biography
 
-Hello! I am **Runyu Lu (陆润宇)**, a Ph.D. Candidate at the **University of Chinese Academy of Sciences (UCAS)**, specializing in Computer Applied Technology at the School of Artificial Intelligence (Institute of Automation). My expected graduation date is **June 2026**.
+Hello! I am **Runyu Lu (陆润宇)**, a recent Ph.D. graduate from the **University of Chinese Academy of Sciences (UCAS)** in Computer Applied Technology. I completed my Ph.D. in **July 2026**. I specialize in **Game Theory** and **Multi-Agent Reinforcement Learning**, and I am initiating **Equilibrium Crucible** to provide potential training environments with multi-agent complexity, while fitting traditional RL paradigms.
 
-My research is centered around **Game Theory and Deep Reinforcement Learning (DRL)**, with a focus on developing robust and theoretically grounded algorithms for complex multi-agent systems. I am particularly interested in equilibrium learning theory and its application in real-world adversarial settings.
+My research is centered around **Game Theory and Deep Reinforcement Learning (DRL)** for multi-agent systems. While my earlier work focused on **equilibrium learning** with last-iterate convergence guarantees, my recent interest lies in **policy generalization**—developing robust strategies that transfer across varying game structures, information regimes, and different decision levels. I proposed **Equilibrium Policy Generalization (EPG)**; **R2PS** (ICLR 2026), which extends EPG via belief maintenance to unify perfect- and imperfect-information adversarial decision-making; and a working paper on **multi-level strategic generalization** in networked pursuit-evasion, where one graph representation unifies sensor placement with cooperative pursuit in an adversarial game under imperfect information.
 
 I hold a B.Eng. in Computer Science and Technology from the University of Chinese Academy of Sciences (2021).
 
@@ -16,23 +16,26 @@ I hold a B.Eng. in Computer Science and Technology from the University of Chines
 
 ### Research Focus
 
-My primary goal is to develop model-based, online, or offline learning algorithms with **last-iterate convergence guarantees** towards approximate or exact Nash equilibria, facilitating stable implementation in deep RL contexts. Key research themes include:
+My primary goal is to develop model-based, offline, or online learning algorithms with **last-iterate convergence guarantees** towards approximate or exact equilibria or optimal solutions, facilitating stable implementation in deep RL contexts. Key research themes include:
 
 * **Equilibrium Finding Theory** and Last-Iterate Convergence.
 * **Multi-Agent Reinforcement Learning (MARL)** in Dynamic Games.
-* **Equilibrium Policy Generalization (EPG)** for Cross-Domain Robustness.
+* **Equilibrium Policy Generalization (EPG)** for Adversarial Robustness.
 * **Worst-Case Robust Real-Time Strategies (R2PS)** under Partial Observability.
+* **Multi-Level Strategic Generalization** in Networked Pursuit-Evasion Games.
+* **Equilibrium Crucible**, potential training environments with multi-agent complexity, while fitting traditional RL paradigms.
 
 ### Education
 
-* **Ph.D. Candidate (2021 – Expected 2026):** Computer Applied Technology, UCAS.
-    * *Advisor:* Prof. Dongbin Zhao.
-    * *Dissertation Topic:* Equilibrium Finding Theory and Reinforcement Learning for Dynamic Games.
+* **Ph.D. (2021 – 2026):** Computer Applied Technology, UCAS.
+    * *Advisor:* Prof. Dongbin Zhao.
+    * *Dissertation Topic:* Equilibrium Finding Theory and Reinforcement Learning for Dynamic Games.
 * **B.Eng. (2017 – 2021):** Computer Science and Technology, UCAS.
     * *GPA:* 3.92/4.00.
 
 ### Awards
 
+* **2026:** Outstanding Graduate, University of Chinese Academy of Sciences.
 * **2025:** National Scholarship for Doctoral Students, University of Chinese Academy of Sciences.
 * **2025:** IEEE CIS Graduate Student Research Grant, IEEE Computational Intelligence Society.
 * **2018:** Silver Medal, ICPC Asia-East Continent Final, Association for Computing Machinery.
@@ -42,5 +45,5 @@ My primary goal is to develop model-based, online, or offline learning algorithm
 
 | Category | Expertise |
 | :--- | :--- |
-| **Programming** | C++, Python, and LLMs |
+| **Programming** | Building hierarchical coding-agent framework for automated RL theoretical research |
 | **Core Expertise** | Reinforcement Learning, Game Theory, Algorithm Design, Multi-Agent Systems |

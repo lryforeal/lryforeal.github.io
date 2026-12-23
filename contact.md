@@ -6,9 +6,7 @@ permalink: /contact/
 
 ## Get in Touch
 
-I am currently seeking a Postdoctoral Researcher position (expected start July 2026) in algorithmic game theory or deep reinforcement learning, particularly related to Multi-Agent RL.
-
-Please feel free to reach out regarding research collaboration, post-doc opportunities, or general academic discussion.
+Please feel free to reach out regarding collaboration or general academic discussion.
 
 | Method | Detail |
 | :--- | :--- |

@@ -7,9 +7,9 @@ permalink: /
     <img src="/assets/img/photo.jpg" alt="Runyu Lu Photo" width="180"/> 
 </div>
 
-Hello! I'm **Runyu Lu (陆润宇)**, a Ph.D. Candidate specializing in **Game Theory and Reinforcement Learning** at the University of Chinese Academy of Sciences (UCAS), supervised by **Prof. Dongbin Zhao**.
+Hello! I'm **Runyu Lu (陆润宇)**, a recent Ph.D. in Computer Applied Technology (Jul. 2026) from the University of Chinese Academy of Sciences (UCAS), supervised by **Prof. Dongbin Zhao**. I specialize in **Game Theory** and **Multi-Agent Reinforcement Learning**, and I am initiating **Equilibrium Crucible** to provide potential training environments with multi-agent complexity, while fitting traditional RL paradigms.
 
-My research focuses on **equilibrium learning**, aiming to develop model-based, offline, or online Multi-Agent Reinforcement Learning (MARL) algorithms with **last-iterate convergence guarantees** in dynamic games or multi-agent systems. I also proposed the **Equilibrium Policy Generalization** paradigm for real-time robust strategies under time-varying game dynamics.
+My research focuses on **equilibrium learning**, aiming to develop model-based, offline, or online Multi-Agent Reinforcement Learning (MARL) algorithms with **last-iterate convergence guarantees** in dynamic games or multi-agent systems. I proposed **Equilibrium Policy Generalization (EPG)**, **R2PS** for partial observability via belief maintenance, and a working paper on **multi-level strategic generalization**, in which one graph representation unifies sensor placement with cooperative pursuit in an adversarial game under imperfect information.
 
 Prior to my Ph.D., I earned my B.Eng. in Computer Science and Technology from the University of Chinese Academy of Sciences.
 
@@ -17,7 +17,13 @@ Prior to my Ph.D., I earned my B.Eng. in Computer Science and Technology from th
 
 ## 📰 News
 
-* **[Apr 2026]** I am attending the **14h International Conference on Learning Representations** in Rio de Janeiro, Brazil. My poster will be presented on Thu, Apr 23, 2026 at Pavilion 4 P4-#4705 (3:15 PM – 5:45 PM). Come to chat with me if you will be there!
+* **[Nov 2026]** I am initiating **Equilibrium Crucible**, providing potential training environments with multi-agent complexity, while fitting traditional RL paradigms.
+
+* **[Jul 2026]** I graduated from UCAS and was honored as **Outstanding Graduate**.
+
+* **[May 2026]** I successfully defended my Ph.D. dissertation, **Equilibrium Finding Theory and Reinforcement Learning for Dynamic Games**, with unanimous excellent ratings from the defense committee.
+
+* **[Apr 2026]** I attended the **14th International Conference on Learning Representations** in Rio de Janeiro, Brazil, and presented the **R2PS** poster.
 
 * **[Jan 2026]** Our paper "**R2PS: Worst-Case Robust Real-Time Pursuit Strategies under Partial Observability**" was accepted to **ICLR 2026**!
 
@@ -30,9 +36,16 @@ Prior to my Ph.D., I earned my B.Eng. in Computer Science and Technology from th
 
 ---
 
-## 📚 Selected Publications
+## 📚 Publications (first author)
 
 ### Conference Papers
+
+* **[ICLR 2026] R2PS: Worst-Case Robust Real-Time Pursuit Strategies under Partial Observability.**
+    * **Lu, R.**, Shi, R., Zhu Y., Zhao D.
+    * *The 14th International Conference on Learning Representations (ICLR)*, 2026.
+    * [openreview.net/pdf?id=zqA7Q9Q21L](https://openreview.net/pdf?id=zqA7Q9Q21L)
+
+    **Summary:** Extends EPG via **belief maintenance** to unify perfect- and imperfect-information **adversarial** decision-making in graph-based PEGs under **partial observability** and **asynchronous moves**. Learns robust, real-time GNN policies against asynchronous-move evasion strategies, achieving superior zero-shot generalization.
 
 * **[NeurIPS 2025] Equilibrium Policy Generalization: A Reinforcement Learning Framework for Cross-Graph Zero-Shot Generalization in Pursuit-Evasion Games.**
     * **Lu, R.**, Zhang, P., Shi, R., et al.
@@ -57,7 +70,7 @@ Prior to my Ph.D., I earned my B.Eng. in Computer Science and Technology from th
 
 ### Journal Paper
 
-* **[IEEE TNNLS 2024] Last-Iterate Convergence to Approximate Nash Equilibria in Multiplayer Imperfect Information Games.**
+* **[IEEE TNNLS 2025] Last-Iterate Convergence to Approximate Nash Equilibria in Multiplayer Imperfect Information Games.**
     * **Lu, R.**, Zhu, Y., Zhao D, et al.
     * *IEEE Transactions on Neural Networks and Learning Systems (TNNLS)*, Vol. 36, No. 8, 2025.
     * [ieeexplore.ieee.org/abstract/document/10806634](https://ieeexplore.ieee.org/abstract/document/10806634)
@@ -66,8 +79,7 @@ Prior to my Ph.D., I earned my B.Eng. in Computer Science and Technology from th
 
 ### Working Paper
 
-* **[ICLR 2026] R2PS: Worst-Case Robust Real-Time Pursuit Strategies under Partial Observability.**
-    * **Lu, R.**, Shi, R., Zhu Y., Zhao D. (accepted to ICLR 2026)
-    * [arxiv.org/pdf/2511.17367](https://arxiv.org/pdf/2511.17367)
+* **[Working Paper] Multi-Level Strategic Generalization in Networked Pursuit-Evasion Games.**
+    * **Lu, R.**, Shi, R., Zhu Y., Zhao D. (manuscript to be released soon)
 
-    **Summary:** Proposes **Worst-Case Robust Real-Time Pursuit Strategies (R2PS)** for graph-based PEGs under **partial observability** and **asynchronous moves**. Integrates a belief preservation mechanism with the EPG framework to learn robust, real-time GNN policies against asynchronous-move evasion strategies, achieving superior zero-shot generalization.
+    **Summary:** One graph representation unifies a single agent placing sensors with cooperative pursuers in an adversarial game under imperfect information. Parameters and updates stay separate, and the policies transfer across unseen street graphs. Capture within one hop and observation within two hops stay fixed.

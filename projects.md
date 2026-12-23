@@ -6,20 +6,25 @@ permalink: /projects/
 
 ## Featured Research Appointments
 
-### 1. Equilibrium Finding in Multi-Agent Systems
+### 1. Equilibrium Crucible
+* **Role:** Project Initiator (Nov. 2026 – present)
+* **Description:** Coding agents can build simulators from the written rules of existing real-world games, and sophisticated multi-agent reinforcement learning can precompute strategies close to equilibrium. Players and designers can refer to those strategies. The environments with these equilibrium opponents embedded form the Equilibrium Crucible, potential training environments with multi-agent complexity, while fitting traditional RL paradigms.
+* **Key Outcomes:** A multiplayer game can keep simple rules, and adding players is enough for the optimal solution to demand a very high level of strategy, while the embedded opponents keep the learning problem more stationary. In Equilibrium Crucible, widely validated single-agent reinforcement learning algorithms can acquire generalizable intelligence for the learning agent, without over-exploiting preferential opponent strategies.
+
+### 2. Equilibrium Finding in Multi-Agent Systems
 * **Description:** Core research focusing on theoretically rigorous and practically applicable algorithms for finding Nash equilibria in complex stochastic games. This work led to the development of methods like **Constrained Exploitability Descent (CED)** and **Divergence-Regularized Discounted Aggregation (DRDA)**.
 * **Key Outcomes:** Converging algorithms designed specifically for integration with Deep RL and large-scale function approximation.
-* **Related Publications:** ICML 2025, ICLR 2025, IEEE TNNLS 2024.
+* **Related Publications:** ICML 2025, ICLR 2025, IEEE TNNLS 2025.
 
-### 2. Equilibrium Policy Generalization (EPG)
+### 3. Equilibrium Policy Generalization (EPG)
 * **Description:** Developed a novel RL paradigm for deriving **real-time robust strategies** in adversarial games (e.g., pursuit-evasion games) under dynamically changing environments (e.g., varying graph structures).
-* **Key Outcomes:** Achieved desirable cross-graph zero-shot generalization performance, critical for real-world robotics and security applications.
+* **Key Outcomes:** Achieved desirable cross-graph zero-shot generalization performance, beneficial to real-world robotics and security applications.
 * **Related Publications:** NeurIPS 2025.
 
-### 3. Hierarchical Campus Security System
-* **Description:** An applied project focused on enabling real-time, robust decision-making for security robots. The system includes modules for sensor allocation and **worst-case robust robotic pursuit** under partial observability.
-* **Key Outcomes:** Development of the **R2PS** approach, allowing for real-time strategy generation in dynamical security scenarios.
-* **Related Publications:** ICLR 2026 (and an upcoming manuscript).
+### 4. Multi-Level Strategic Generalization in Networked Pursuit-Evasion Games
+* **Description:** Builds on EPG and R2PS. One graph representation unifies a single agent placing sensors with a low-level policy in which pursuers cooperate in an adversarial game under imperfect information. Parameters and updates stay separate.
+* **Key Outcomes:** The policies transfer across unseen street graphs. Capture within one hop and observation within two hops stay fixed. **R2PS** (ICLR 2026) extends EPG via belief maintenance for perfect- and imperfect-information adversarial decisions.
+* **Related Publications:** ICLR 2026 (R2PS); manuscript (working paper, to be released soon).
 
 <hr>
 
