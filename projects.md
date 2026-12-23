@@ -4,8 +4,6 @@ title: Research Projects
 permalink: /projects/
 ---
 
-## Featured Research Appointments
-
 ### 1. Equilibrium Crucible
 * **Role:** Project Initiator (Nov. 2026 – present)
 * **Description:** Coding agents can build simulators from the written rules of existing real-world games, and sophisticated multi-agent reinforcement learning can precompute strategies close to equilibrium. Players and designers can refer to those strategies. The environments with these equilibrium opponents embedded form the Equilibrium Crucible. The ultimate purpose is to provide potential training environments for any artificial super learners trained from scratch, with multi-agent complexity, while fitting traditional RL paradigms.
@@ -16,15 +14,10 @@ permalink: /projects/
 * **Key Outcomes:** Converging algorithms designed specifically for integration with Deep RL and large-scale function approximation.
 * **Related Publications:** ICML 2025, ICLR 2025, IEEE TNNLS 2025.
 
-### 3. Equilibrium Policy Generalization (EPG)
-* **Description:** Developed a novel RL paradigm for deriving **real-time robust strategies** in adversarial games (e.g., pursuit-evasion games) under dynamically changing environments (e.g., varying graph structures).
-* **Key Outcomes:** Achieved desirable cross-graph zero-shot generalization performance, beneficial to real-world robotics and security applications.
-* **Related Publications:** NeurIPS 2025.
-
-### 4. Multi-Level Strategic Generalization in Networked Pursuit-Evasion Games
-* **Description:** A security team on a street graph chooses where a few sensors should stand, then moves pursuers after a detection. One graph representation is trained separately for the two decisions, with separate parameters and a separate update at each level. Cooperative pursuit, an adversarial game and imperfect information are reduced by sequential decisions, a fixed equilibrium opponent and a belief.
-* **Key Outcomes:** Both policies transfer to held-out metropolitan maps with no per-map retraining. **R2PS** (ICLR 2026) extends EPG via belief maintenance for perfect- and imperfect-information adversarial decisions.
-* **Related Publications:** ICLR 2026 (R2PS); manuscript (working paper, to be released soon).
+### 3. Multi-Level Strategic Generalization in Networked Pursuit-Evasion Games
+* **Description:** Builds on **Equilibrium Policy Generalization (EPG)**, an RL paradigm for real-time robust strategies in adversarial games under dynamically changing environments, such as pursuit-evasion on varying graph structures. A security team on a street graph chooses where a few sensors should stand, then moves pursuers after a detection. One graph representation is trained separately for the two decisions, with separate parameters and a separate update at each level. Cooperative pursuit, an adversarial game and imperfect information are reduced by sequential decisions, a fixed equilibrium opponent and a belief.
+* **Key Outcomes:** EPG achieved cross-graph zero-shot generalization. Both policies of the multi-level work transfer to held-out metropolitan maps with no per-map retraining. **R2PS** (ICLR 2026) extends EPG via belief maintenance for perfect- and imperfect-information adversarial decisions.
+* **Related Publications:** NeurIPS 2025 (EPG); ICLR 2026 (R2PS); manuscript (working paper, to be released soon).
 
 <hr>
 
