@@ -8,9 +8,7 @@ permalink: /about/
 
 Hello! I am **Runyu Lu (陆润宇)**, from the **University of Chinese Academy of Sciences (UCAS)**. I completed my Ph.D. in July 2026, specializing in **Game Theory** and **Multi-Agent Reinforcement Learning**. I am currently initiating **Equilibrium Crucible** project, whose ultimate purpose is to provide potential training environments for any artificial super learners trained from scratch, with multi-agent complexity while fitting traditional RL paradigms.
 
-My research is centered around **Game Theory and Deep Reinforcement Learning (DRL)** for multi-agent systems. While my earlier work focused on **equilibrium learning** with last-iterate convergence guarantees, my recent interest lies in **policy generalization**—developing robust strategies that transfer across varying game structures, information regimes, and different decision levels. I proposed **Equilibrium Policy Generalization (EPG)**; **R2PS** (ICLR 2026), which extends EPG via belief maintenance to unify perfect- and imperfect-information adversarial decision-making; and a working paper on **multi-level strategic generalization** in networked pursuit-evasion, where one graph representation, trained separately for sensor placement and pursuit, lets both decisions transfer to an unseen street graph in one forward pass.
-
-I hold a B.Eng. in Computer Science and Technology from the University of Chinese Academy of Sciences (2021).
+My research develops equilibrium learning and policy generalization for multi-agent systems, including **Equilibrium Policy Generalization (EPG)**, **R2PS**, and a working paper on multi-level strategic generalization. Before the Ph.D., I earned a B.Eng. in Computer Science and Technology from UCAS (2021).
 
 ## Academic Highlights
 
