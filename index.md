@@ -78,27 +78,33 @@ My research develops equilibrium finding theory with last-iterate convergence gu
 * **[Working Paper] Multi-Level Strategic Generalization in Networked Pursuit-Evasion Games.**
     * **Lu, R.**, Shi, R., Zhu Y., Zhao D. (manuscript to be released soon)
 
-    **Summary:** Presents a **multi-level strategic generalization** method for networked pursuit-evasion games, building on EPG and R2PS. One graph representation is trained separately for **sensor allocation** and **pursuit** under imperfect information, with separate parameters and updates at each level. Both policies transfer to held-out metropolitan maps with no per-map retraining: learned sensor layouts outperform random and maximum-degree placement, and the pursuit policy outperforms belief dynamic programming on the held-out metropolitan maps.
+    **Summary:** Presents a **multi-level strategic generalization** method for networked pursuit-evasion games, building on EPG and R2PS. One graph representation is trained separately for **sensor allocation** and **pursuit** under imperfect information, with separate parameters and updates at each level. Both policies transfer to held-out metropolitan maps with no per-map retraining: learned sensor layouts outperform random and maximum-degree placement, and the pursuit policy outperforms dynamic programming (DP) strategies averaged by belief inputs on the held-out metropolitan maps.
+
+    The two animations below follow one held-out Big Ben pursuit from step 0 to the end, with no sensors. Navy and teal are the two pursuers, and red is the evader. On the left, dynamic programming (DP) strategies averaged by belief inputs run the whole episode. After the evader leaves sight, the pursuers follow a drifted belief, remain near that mode, and the episode ends in failure at step 128. On the right, the same episode starts from step 0 under the same DP strategies. Once that DP run has failed to finish, the learned policy takes over from the same positions and belief, sends the two pursuers onto different branches, and continues until capture at step 204. Each animation starts at step 0 and stops at its own end.
 
     <div style="display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px;">
       <figure style="margin: 0; flex: 1 1 240px;">
-        <img class="sync-pursuit" src="/assets/pursuit_fail/BigBen_dp_fail.gif" data-src="/assets/pursuit_fail/BigBen_dp_fail.gif" alt="Big Ben: belief DP runs the episode and fails" width="525" height="525" style="width: 100%; height: auto;"/>
-        <figcaption>Belief DP throughout. The episode fails.</figcaption>
+        <img class="sync-pursuit" src="/assets/pursuit_fail/BigBen_dp_fail.gif" data-src="/assets/pursuit_fail/BigBen_dp_fail.gif" alt="Big Ben: dynamic programming (DP) strategies averaged by belief inputs run from step 0 to the end and fail" width="525" height="525" style="width: 100%; height: auto;"/>
+        <figcaption>From step 0 to the end: dynamic programming (DP) strategies averaged by belief inputs. The episode fails at step 128.</figcaption>
       </figure>
       <figure style="margin: 0; flex: 1 1 240px;">
-        <img class="sync-pursuit" src="/assets/pursuit_fail/BigBen_dp128_rl.gif" data-src="/assets/pursuit_fail/BigBen_dp128_rl.gif" alt="Big Ben: same belief DP opening, then the learned policy continues and captures" width="525" height="525" style="width: 100%; height: auto;"/>
-        <figcaption>Same DP opening; the learned policy continues and captures.</figcaption>
+        <img class="sync-pursuit" src="/assets/pursuit_fail/BigBen_dp128_rl.gif" data-src="/assets/pursuit_fail/BigBen_dp128_rl.gif" alt="Big Ben: the same episode from step 0, DP strategies fail to finish, then the learned policy continues and captures" width="525" height="525" style="width: 100%; height: auto;"/>
+        <figcaption>From step 0 to the end: the same DP opening fails to finish; the learned policy then continues and captures at step 204.</figcaption>
       </figure>
     </div>
     <script>
     (function () {
       var imgs = document.querySelectorAll("img.sync-pursuit");
       if (imgs.length < 2) return;
+      var cycleMs = 29820;
+      var timer = null;
       function startTogether() {
         var stamp = Date.now();
         imgs.forEach(function (img) {
           img.src = img.getAttribute("data-src") + "?sync=" + stamp;
         });
+        if (timer) clearTimeout(timer);
+        timer = setTimeout(startTogether, cycleMs + 120);
       }
       var left = imgs.length;
       imgs.forEach(function (img) {
