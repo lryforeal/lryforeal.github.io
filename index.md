@@ -15,7 +15,7 @@ My research develops equilibrium finding theory with last-iterate convergence gu
 
 ## 📰 News
 
-* **[Nov 2026]** I initiated the **Equilibrium Crucible** project, aiming to provide complex multi-agent training environments embedded with interaction partners. In these stationary environments, super learners can develop their intelligence.
+* **[Nov 2026]** I initiated the **Equilibrium Crucible** project, aiming to provide complex multi-agent training environments embedded with interaction partners that have already acquired equilibrium play. Super learners can develop their intelligence without suffering from environmental non-stationarity.
 
 * **[Jul 2026]** I graduated from UCAS and was honored as **Outstanding Graduate**.
 
