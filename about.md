@@ -28,7 +28,8 @@ My primary goal is to develop model-based, offline, or online learning algorithm
 
 ### Education
 
-* **Ph.D. (2021 – 2026):** Computer Applied Technology, UCAS. * *Outstanding Graduate*
+* **Ph.D. (2021 – 2026):** Computer Applied Technology, UCAS.
+    * *Outstanding Graduate*
     * *Advisor:* Prof. Dongbin Zhao.
     * *Dissertation Topic:* Equilibrium Finding Theory and Reinforcement Learning for Dynamic Games.
 * **B.Eng. (2017 – 2021):** Computer Science and Technology, UCAS.
