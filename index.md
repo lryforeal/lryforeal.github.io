@@ -84,12 +84,14 @@ My research develops equilibrium finding theory with last-iterate convergence gu
 
     <div style="display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px;">
       <figure style="margin: 0; flex: 1 1 240px;">
-        <img class="sync-pursuit" src="/assets/pursuit_fail/BigBen_dp_fail.gif" data-src="/assets/pursuit_fail/BigBen_dp_fail.gif" alt="Big Ben: dynamic programming (DP) strategies with belief inputs run from step 0 to the end and fail" width="525" height="525" style="width: 100%; height: auto;"/>
-        <figcaption>From step 0 to the end: dynamic programming (DP) strategies with belief inputs. The episode fails at step 128.</figcaption>
+        <img class="sync-pursuit" data-src="/assets/pursuit_fail/BigBen_dp_fail.gif" alt="Big Ben: dynamic programming (DP) strategies with belief inputs run from step 0 to the end and fail" width="525" height="525" style="width: 100%; height: auto;"/>
+        <noscript><img src="/assets/pursuit_fail/BigBen_dp_fail.gif" alt="Big Ben: dynamic programming (DP) strategies with belief inputs run from step 0 to the end and fail" width="525" height="525" style="width: 100%; height: auto;"/></noscript>
+        <figcaption>Dynamic programming (DP) strategies with belief inputs. The episode fails at step 128.</figcaption>
       </figure>
       <figure style="margin: 0; flex: 1 1 240px;">
-        <img class="sync-pursuit" src="/assets/pursuit_fail/BigBen_dp128_rl.gif" data-src="/assets/pursuit_fail/BigBen_dp128_rl.gif" alt="Big Ben: the same episode from step 0, then the learned policy takes over at step 129 and captures" width="525" height="525" style="width: 100%; height: auto;"/>
-        <figcaption>From step 0 to the end: the same DP opening; the learned policy takes over at step 129 and captures at step 204.</figcaption>
+        <img class="sync-pursuit" data-src="/assets/pursuit_fail/BigBen_dp128_rl.gif" alt="Big Ben: the same episode from step 0, then the learned policy takes over at step 129 and captures" width="525" height="525" style="width: 100%; height: auto;"/>
+        <noscript><img src="/assets/pursuit_fail/BigBen_dp128_rl.gif" alt="Big Ben: the same episode from step 0, then the learned policy takes over at step 129 and captures" width="525" height="525" style="width: 100%; height: auto;"/></noscript>
+        <figcaption>The same DP opening; the learned policy takes over at step 129 and captures at step 204.</figcaption>
       </figure>
     </div>
     <script>
@@ -97,9 +99,8 @@ My research develops equilibrium finding theory with last-iterate convergence gu
       var imgs = document.querySelectorAll("img.sync-pursuit");
       if (imgs.length < 2) return;
       function startTogether() {
-        var stamp = Date.now();
         imgs.forEach(function (img) {
-          img.src = img.getAttribute("data-src") + "?sync=" + stamp;
+          if (!img.getAttribute("src")) img.src = img.getAttribute("data-src");
         });
       }
       var left = imgs.length;
