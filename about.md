@@ -30,7 +30,7 @@ My primary goal is to develop model-based, offline, or online learning algorithm
 
 * **Ph.D. (2021 – 2026):** Computer Applied Technology, UCAS.
     * *Outstanding Graduate*
-    * *Supervisor:* Prof. Dongbin Zhao.    *Advisor:* Dr. Yuanheng Zhu
+    * *Supervisor:* Prof. Dongbin Zhao.&nbsp;&nbsp;&nbsp;&nbsp;*Advisor:* Dr. Yuanheng Zhu
     * *Dissertation Topic:* Equilibrium Finding Theory and Reinforcement Learning for Dynamic Games.
 * **B.Eng. (2017 – 2021):** Computer Science and Technology, UCAS.
     * *GPA:* 3.92/4.00.
