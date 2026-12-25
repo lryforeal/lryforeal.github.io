@@ -82,11 +82,32 @@ My research develops equilibrium finding theory with last-iterate convergence gu
 
     <div style="display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px;">
       <figure style="margin: 0; flex: 1 1 240px;">
-        <img src="/assets/pursuit_fail/BigBen_dp128_rl.gif" alt="Big Ben: belief DP fails by step 128, then the learned policy continues and captures" style="width: 100%;"/>
-        <figcaption>Big Ben. Belief DP fails by step 128; the learned policy continues from that state and captures.</figcaption>
+        <img class="sync-pursuit" src="/assets/pursuit_fail/BigBen_dp_fail.gif" data-src="/assets/pursuit_fail/BigBen_dp_fail.gif" alt="Big Ben: belief DP runs the episode and fails" width="525" height="525" style="width: 100%; height: auto;"/>
+        <figcaption>Belief DP throughout. The episode fails.</figcaption>
       </figure>
       <figure style="margin: 0; flex: 1 1 240px;">
-        <img src="/assets/pursuit_fail/Sydney_dp128_rl.gif" alt="Sydney: belief DP fails by step 128, then the learned policy continues and captures" style="width: 100%;"/>
-        <figcaption>Sydney. Belief DP fails by step 128; the learned policy continues from that state and captures.</figcaption>
+        <img class="sync-pursuit" src="/assets/pursuit_fail/BigBen_dp128_rl.gif" data-src="/assets/pursuit_fail/BigBen_dp128_rl.gif" alt="Big Ben: same belief DP opening, then the learned policy continues and captures" width="525" height="525" style="width: 100%; height: auto;"/>
+        <figcaption>Same DP opening; the learned policy continues and captures.</figcaption>
       </figure>
     </div>
+    <script>
+    (function () {
+      var imgs = document.querySelectorAll("img.sync-pursuit");
+      if (imgs.length < 2) return;
+      function startTogether() {
+        var stamp = Date.now();
+        imgs.forEach(function (img) {
+          img.src = img.getAttribute("data-src") + "?sync=" + stamp;
+        });
+      }
+      var left = imgs.length;
+      imgs.forEach(function (img) {
+        var pre = new Image();
+        pre.onload = pre.onerror = function () {
+          left -= 1;
+          if (left === 0) startTogether();
+        };
+        pre.src = img.getAttribute("data-src");
+      });
+    })();
+    </script>
