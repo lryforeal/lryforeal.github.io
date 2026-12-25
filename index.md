@@ -78,7 +78,7 @@ My research develops equilibrium finding theory with last-iterate convergence gu
 * **[Working Paper] Multi-Level Strategic Generalization in Networked Pursuit-Evasion Games.**
     * **Lu, R.**, Shi, R., Zhu Y., Zhao D. (manuscript to be released soon)
 
-    **Summary:** Presents a **multi-level strategic generalization** method for networked pursuit-evasion games, building on EPG and R2PS. One graph representation is trained separately for **sensor allocation** and **pursuit** under imperfect information, with separate parameters and updates at each level. Both policies transfer to held-out metropolitan maps with no per-map retraining: learned sensor layouts outperform random and maximum-degree placement, and the pursuit policy outperforms dynamic programming (DP) with belief inputs on the held-out metropolitan maps.
+    **Summary:** Presents a **multi-level strategic generalization** method for networked pursuit-evasion games, building on EPG and R2PS. One graph representation is trained separately for **sensor allocation** and **pursuit** under imperfect information. Both policies transfer to held-out metropolitan maps with no per-map retraining: learned sensor layouts outperform random and maximum-degree placement, and the pursuit policy outperforms dynamic programming (DP) with belief inputs.
 
     The two animations below follow one held-out Big Ben pursuit from step 0 to the end, without sensors. Under limited observation (2 hops), the RL learner can still capture the evader (with perfect information and one-move prediction), while the DP solver gets stuck.
 
