@@ -86,7 +86,7 @@ My research develops equilibrium finding theory with last-iterate convergence gu
       <figure style="margin: 0; flex: 1 1 240px;">
         <img class="sync-pursuit" data-src="/assets/pursuit_fail/BigBen_dp_fail.gif" alt="Big Ben: dynamic programming (DP) strategies with belief inputs run from step 0 to the end and fail" width="525" height="525" style="width: 100%; height: auto;"/>
         <noscript><img src="/assets/pursuit_fail/BigBen_dp_fail.gif" alt="Big Ben: dynamic programming (DP) strategies with belief inputs run from step 0 to the end and fail" width="525" height="525" style="width: 100%; height: auto;"/></noscript>
-        <figcaption>Dynamic programming (DP) strategies with belief inputs. The episode fails at step 128.</figcaption>
+        <figcaption>Dynamic programming (DP) strategies with belief inputs. The pursuit is stuck at step 128.</figcaption>
       </figure>
       <figure style="margin: 0; flex: 1 1 240px;">
         <img class="sync-pursuit" data-src="/assets/pursuit_fail/BigBen_dp128_rl.gif" alt="Big Ben: the same episode from step 0, then the learned policy takes over at step 129 and captures" width="525" height="525" style="width: 100%; height: auto;"/>
