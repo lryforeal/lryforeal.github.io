@@ -12,7 +12,7 @@ permalink: /projects/
 ### 2. Equilibrium Finding in Multi-Agent Systems (previous)
 * **Description:** Core research focusing on theoretically rigorous and practically applicable algorithms for finding Nash equilibria in complex stochastic games. This work led to the development of methods like **Constrained Exploitability Descent (CED)** and **Divergence-Regularized Discounted Aggregation (DRDA)**.
 * **Key Outcomes:** Converging algorithms designed specifically for integration with Deep RL and large-scale function approximation.
-* **Related Publications:** ICML 2025 (CED), ICLR 2025 (DRDA), IEEE TNNLS 2025.
+* **Related Publications:** ICML 2025 (CED), ICLR 2025 (DRDA), IEEE TNNLS 2024.
 
 ### 3. Multi-Level Strategic Generalization in Networked Pursuit-Evasion Games (previous)
 * **Description:** A security team on a street graph chooses where a few sensors should stand, then moves pursuers after a detection. One graph representation is trained separately for the two decisions, with separate parameters and a separate update at each level. Cooperative pursuit, an adversarial game and imperfect information are reduced by sequential decisions, a fixed equilibrium opponent and a belief.
